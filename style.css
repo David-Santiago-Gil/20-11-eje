@@ -1,0 +1,289 @@
+/* Variables para Colores y Efectos Morado Neón */
+:root {
+    --color-neon: #BF00FF; /* Morado Neón Principal */
+    --color-dark-bg: #000; /* Fondo Negro base */
+    --color-card-bg: #100020; /* Fondo muy oscuro para tarjetas */
+    --color-text-light: #FFFFFF; /* Texto blanco principal */
+    --color-text-muted: #D0D0D0; /* Texto atenuado (gris claro) */
+    
+    /* Mixin de Sombra Neón Morada */
+    --shadow-light: 0 0 5px var(--color-neon), 0 0 10px rgba(191, 0, 255, 0.5);
+    --shadow-strong: 0 0 10px var(--color-neon), 0 0 20px var(--color-neon), 0 0 40px rgba(191, 0, 255, 0.8);
+}
+
+/* --- 1. Estilos Base y Body --- */
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-dark-bg);
+    color: var(--color-text-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Títulos y Enlaces Generales (Morado Neón) */
+.text-danger, .navbar-brand, h2.text-danger, .intro-neon h1 {
+    color: var(--color-neon) !important;
+    text-shadow: var(--shadow-light);
+}
+
+/* TODOS los elementos "text-warning" ahora serán Morado Neón para consistencia */
+h3.text-warning, .text-warning { 
+    color: var(--color-neon) !important; 
+    text-shadow: var(--shadow-light);
+}
+
+/* --- 2. Navbar --- */
+.navbar {
+    background-color: var(--color-dark-bg) !important;
+    border-bottom: 1px solid rgba(191, 0, 255, 0.4);
+    box-shadow: 0 0 15px rgba(191, 0, 255, 0.4);
+}
+
+.navbar .nav-link {
+    color: var(--color-text-light) !important;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.navbar .nav-link:hover, .navbar .nav-link.active {
+    color: var(--color-neon) !important;
+    text-shadow: var(--shadow-light);
+}
+
+.navbar-profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--color-neon);
+    box-shadow: var(--shadow-light);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.navbar-profile-img:hover {
+    transform: scale(1.1);
+    box-shadow: var(--shadow-strong);
+}
+
+/* --- 3. Contenido Principal (Noticias) --- */
+.intro-neon {
+    border: 2px solid var(--color-neon);
+    box-shadow: var(--shadow-light);
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+}
+
+.btn-scroll {
+    color: var(--color-neon);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+.btn-scroll:hover {
+    color: var(--color-text-light);
+    text-shadow: var(--shadow-light);
+}
+
+/* Tarjetas de Información (info-card) - Estilo Cuadrado y Organizado */
+.info-card {
+    background-color: var(--color-card-bg);
+    border: 1px solid rgba(191, 0, 255, 0.4);
+    border-radius: 8px; 
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 8px rgba(191, 0, 255, 0.2);
+}
+
+.info-card:hover {
+    border-color: var(--color-neon);
+    box-shadow: var(--shadow-light);
+    transform: translateY(-5px);
+}
+
+.info-card h4 {
+    color: var(--color-neon);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    border-bottom: 1px solid rgba(191, 0, 255, 0.3);
+    padding-bottom: 5px;
+    text-shadow: 0 0 3px var(--color-neon);
+}
+
+.info-card p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* --- 4. Formularios (Contactos) --- */
+.form-label {
+    color: var(--color-neon);
+    font-weight: bold;
+    text-shadow: 0 0 2px var(--color-neon);
+}
+
+.form-control {
+    background-color: #0d001a !important; /* Fondo muy oscuro con tinte morado */
+    border: 1px solid #444 !important;
+    color: var(--color-text-light) !important;
+}
+
+.form-control:focus {
+    border-color: var(--color-neon) !important;
+    box-shadow: var(--shadow-light) !important;
+}
+
+.btn-primary, .btn-outline-success {
+    border-color: var(--color-neon) !important;
+    box-shadow: var(--shadow-light);
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-primary {
+    background-color: #330066 !important; /* Morado oscuro para botón primario */
+    color: var(--color-text-light) !important;
+}
+
+.btn-outline-success {
+    color: var(--color-neon) !important;
+    background-color: transparent !important;
+}
+
+.btn-primary:hover, .btn-outline-success:hover {
+    background-color: var(--color-neon) !important;
+    color: var(--color-dark-bg) !important;
+    box-shadow: var(--shadow-strong) !important;
+}
+
+/* --- 5. Modal (Galería de Operadores) --- */
+.modal-gallery {
+    /* IMPORTANTE: Propiedades para centrar y mostrar correctamente */
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    
+    width: 90%;
+    max-width: 900px;
+    padding: 2.5rem;
+    background-color: #050010; /* Fondo del modal */
+    border: 3px solid var(--color-neon);
+    border-radius: 10px; 
+    box-shadow: var(--shadow-strong);
+    z-index: 1000; 
+}
+
+.modal-title {
+    font-size: 2.2rem;
+}
+
+.btn-close {
+    background: #220044; /* Fondo del botón de cierre */
+    color: var(--color-neon);
+    border-radius: 4px; 
+    border: 1px solid var(--color-neon);
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+
+.btn-close:hover {
+    background: var(--color-neon);
+    color: var(--color-dark-bg);
+    box-shadow: var(--shadow-strong);
+}
+
+.profile-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.profile-item {
+    background-color: #0d001a;
+    border: 2px solid rgba(191, 0, 255, 0.6);
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(191, 0, 255, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.modal-profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid var(--color-neon);
+    box-shadow: var(--shadow-strong); 
+    animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        box-shadow: 0 0 5px var(--color-neon), 0 0 10px rgba(191, 0, 255, 0.4);
+    }
+    to {
+        box-shadow: 0 0 10px var(--color-neon), 0 0 20px rgba(191, 0, 255, 0.8);
+    }
+}
+
+.profile-item h4 {
+    color: var(--color-text-light);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.profile-item p {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+}
+
+/* --- 6. Utilidades (Overlay y Ocultar) --- */
+.hidden {
+    display: none !important;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(8px);
+    z-index: 500; 
+}
+
+/* --- 7. Footer --- */
+footer {
+    background-color: var(--color-dark-bg);
+    border-top: 1px solid var(--color-neon);
+    box-shadow: var(--shadow-light);
+}
+
+footer a {
+    color: var(--color-neon);
+    text-shadow: 0 0 3px var(--color-neon);
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+footer a:hover {
+    color: var(--color-text-light);
+    text-shadow: var(--shadow-light);
+}

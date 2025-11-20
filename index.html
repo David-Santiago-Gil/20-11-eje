@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COD Mobile | Inicio y Noticias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center">
+                <img src="img/usuario.jpg" alt="Perfil Galería" class="navbar-profile-img me-3 btn-open">
+                
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contactanos.html">Contáctanos</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <a class="navbar-brand ms-auto" href="#">Call of Duty Mobile News</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container my-5 flex-grow-1 profile-container">
+        
+        <div class="text-center mb-5 p-4 intro-neon">
+            <h1 class="text-danger">Zona de Despliegue: Noticias Operacionales</h1>
+            <p class="lead text-white-50">Mantente al tanto de las últimas actualizaciones, eventos de clanes y el meta actual de armas.</p>
+            <p><a href="#updates" class="btn-scroll">Ver Últimas Novedades 👇</a></p>
+        </div>
+
+        <h2 id="updates" class="text-center mb-4 text-danger">📰 Actualizaciones y Eventos de la Temporada</h2>
+        
+        <div class="row text-center mb-5">
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
+                    <h4>Nuevas Armas (S10)</h4>
+                    <p>Llegan el **Dingo LMG** y el subfusil **CX-9**. ¡Domina el campo de batalla con el nuevo arsenal!</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
+                    <h4>Colaboración Épica</h4>
+                    <p>Evento crossover con 'Cyberpunk 2077'. Nuevos skins legendarios y un modo de juego futurista.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
+                    <h4>Torneo Global</h4>
+                    <p>Inscripciones abiertas para la Fase 3. Premios en efectivo y reconocimiento global para los clanes.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="text-warning mb-3">🛠️ Ajustes del Balance</h3>
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="info-card wide-card">
+                    <p>La **Kilo 141** recibió un *nerf* ligero en el alcance de daño, y el *buff* del **Type 25** lo ha vuelto un contendiente en el corto alcance. Revisa las notas completas del parche para planificar tu próxima clase.</p>
+                    <small class="text-white-50">Fecha de Parche: 20 Noviembre 2025</small>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="text-center mt-5 mb-3 text-warning">👥 Galería de Operadores</h3>
+        <p class="text-center text-white-50">Haz clic en la imagen de perfil de la barra superior para explorar a nuestros operadores destacados.</p>
+
+    </main>
+    
+    <section class="modal hidden modal-gallery">
+        <div class="flex">
+            <h3 class="modal-title text-center w-100">Galería de Operadores Destacados</h3>
+            <button class="btn-close">X</button>
+        </div>
+        <div class="profile-list" id="profile-list-container">
+            
+            <div class="profile-item">
+                <img src="img/usuario2.jpg" alt="Ghost" class="modal-profile-img">
+                <h4>Operador [Ghost]</h4>
+                <p>Especialista en reconocimiento y combate sigiloso. Rango: Legendario. Arma Favorita: DL Q33. Experto en Battle Royale.</p>
+            </div>
+            
+            <div class="profile-item">
+                <img src="img/usuario3.jpg" alt="Price" class="modal-profile-img">
+                <h4>Operador [Price]</h4>
+                <p>Jugador experimentado en modos de equipo. Liderazgo táctico superior. Rango: Maestro. Arma Favorita: AK-47. Rol: Soporte y Asalto.</p>
+            </div>
+            
+            <div class="profile-item">
+                <img src="img/usuario4.jpg" alt="Soap" class="modal-profile-img">
+                <h4>Operador [Soap]</h4>
+                <p>Experto en asalto frontal y CQB (Combate en Cuartos Cerrados). Rango: Gran Maestro. Arma Favorita: Fennec. Rol: Punto Caliente.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="overlay hidden"></div>
+
+    <footer class="p-4 mt-auto">
+        <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 text-white-50">© 2025 Call of Duty Mobile Fan Page</p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+                <a href="contactanos.html" class="text-decoration-none me-3"><i class="bi bi-chat-dots-fill"></i> Contáctanos</a>
+                <a href="terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos y Condiciones</a>
+                <a href="politicas.html" class="text-decoration-none"><i class="bi bi-file-earmark-lock-fill"></i> Políticas</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script> 
+</body>
+</html>
